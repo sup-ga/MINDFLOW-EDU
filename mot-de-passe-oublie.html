@@ -9,7 +9,8 @@
 
 <form id="passwordStep" class="step" hidden><div class="field"><label for="newPassword">Nouveau mot de passe</label><input id="newPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="8 caractères minimum"></div><div class="field"><label for="confirmPassword">Confirmer le nouveau mot de passe</label><input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Répète le nouveau mot de passe"></div><button class="primary" id="saveBtn" type="submit">Enregistrer le nouveau mot de passe ↗</button></form>
 <p class="fine">Le lien est à usage unique et expire. Si tu ne vois pas l’e-mail, vérifie aussi tes courriers indésirables.</p></section></main><footer><div class="wrap">MindFlow — Apprendre autrement.</div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>if(!window.supabase||typeof window.supabase.createClient!=="function"){document.write('<script src="https://unpkg.com/@supabase/supabase-js@2"><\\/script>');}</script><script>
 const SUPABASE_URL="https://vzgmhdxxlgdiimqtincf.supabase.co";
 const SUPABASE_KEY="sb_publishable_JAtY5AemjObNRI86NMGtlA__c_8tLil";
 const {createClient}=supabase;const client=createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});

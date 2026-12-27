@@ -210,7 +210,8 @@ body.drawer-visible{overflow:hidden}
   window.addEventListener("unhandledrejection",function(e){var reason=e.reason;showBootError("Erreur réseau ou session : "+(reason&&reason.message?reason.message:String(reason||"erreur inconnue")));});
 })();
 </script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>if(!window.supabase||typeof window.supabase.createClient!=="function"){document.write('<script src="https://unpkg.com/@supabase/supabase-js@2"><\\/script>');}</script><script>
 const SUPABASE_URL="https://vzgmhdxxlgdiimqtincf.supabase.co", PUBLIC_KEY="sb_publishable_JAtY5AemjObNRI86NMGtlA__c_8tLil";
 if(!window.supabase||typeof window.supabase.createClient!=="function"){throw new Error("La bibliothèque Supabase n’a pas été chargée (CDN inaccessible).");}
 const db=window.supabase.createClient(SUPABASE_URL,PUBLIC_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
